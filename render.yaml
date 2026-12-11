@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: daily-flow
+    runtime: python
+    plan: starter
+    buildCommand: python -m py_compile server.py
+    startCommand: python server.py
+    healthCheckPath: /
+    disk:
+      name: daily-flow-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: DAILY_FLOW_DB
+        value: /var/data/daily-flow.sqlite3
+      - key: HOST
+        value: 0.0.0.0

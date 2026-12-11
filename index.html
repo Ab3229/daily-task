@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa"><title>Daily Flow — Make room for what matters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app" class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark small">✳</span><span>daylight</span></div>
+      <div class="workspace"><div class="workspace-copy"><strong>My space</strong><small>Personal workspace</small></div></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="navigation">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span>Dashboard</button>
+        <button class="nav-item" data-view="tasks"><span>▤</span>My tasks <i id="all-count"></i></button>
+        <button class="nav-item" data-view="today"><span>☼</span>Today</button>
+        <button class="nav-item" data-view="calendar"><span>▦</span>Calendar</button>
+        <button class="nav-item" data-view="history"><span>◷</span>Previous history</button>
+        <button class="nav-item" data-view="analytics"><span>⌁</span>Analytics</button>
+      </nav>
+      <div class="sidebar-bottom"><button class="nav-item" data-view="settings"><span>⚙</span>Settings</button><div class="sidebar-user"><div class="user-meta"><strong>One shared workspace</strong><small>Tasks saved here</small></div></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-mark small">✳</span>daylight</div><div class="crumb" id="breadcrumb">Workspace <span>/</span> Dashboard</div><div class="top-actions"><button class="icon-btn search-trigger" id="search-open" title="Search tasks">⌕</button><button class="icon-btn" id="theme-toggle" title="Toggle theme">☾</button><button class="btn primary top-add" id="add-task"><span>＋</span> New task</button></div></header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+  <div id="modal-root"></div><div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
